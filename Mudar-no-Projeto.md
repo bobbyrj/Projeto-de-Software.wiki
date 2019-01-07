@@ -1,14 +1,7 @@
 #87090D - cor da empresa
 
-* Date util / pra date sql get time - usar data util dd/mm/aaaa e converter para sql usando gettime
+* Date util / pra date sql get time - usar data util dd/mm/aaaa e converter para sql usando gettime (new java.sql.Date.getTime())
 * Checar radio readonly e retorno por get
-
-* <servlet-mapping>
-*     <servlet-name>login</servlet-name>
-*     <url-pattern>/usuario/getLogin</url-pattern>
-*  </servlet-mapping>
-
-
 * incluir descrição do produto e do defeito no BD
 * incluir código javascript para a tecla enter nao apertar o botao (char13)
 * Criar uma Página final após a insereproduto para inserção dos NS com atualização da página intermediária com os itens incluídos.
